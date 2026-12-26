@@ -1,0 +1,14 @@
+/*
+ * Local font declarations.
+ *
+ * Hebah: place the font file at public/fonts/hebah.woff2
+ * (served at /fonts/hebah.woff2). Until the file exists the browser
+ * silently falls back to the stacks below.
+ */
+@font-face {
+  font-family: 'Hebah';
+  src: url('/fonts/hebah.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
